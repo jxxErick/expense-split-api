@@ -1,5 +1,7 @@
 # expense-split-api
 
+[![CI](https://github.com/jxxErick/expense-split-api/actions/workflows/ci.yml/badge.svg)](https://github.com/jxxErick/expense-split-api/actions/workflows/ci.yml)
+
 API REST para dividir despesas em grupo (viagens, república, rolês): registra quem pagou o quê,
 divide cada gasto de quatro jeitos diferentes, calcula o saldo de cada pessoa e sugere o **menor
 número de transferências** para todo mundo ficar quite.
